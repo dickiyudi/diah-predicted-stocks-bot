@@ -1,0 +1,1 @@
+{"_note":"PLACEHOLDER ONLY. Run: PREDICTED_API_KEY=... node bind.mjs --username diah . That places the far-below-touch bind order and overwrites this file with the real mf1:<base32> nonce and signed receipt. Never hand-write a nonce.","competition":"predicted-stocks-week-01","handle":"diah","nonce":"PENDING-BIND","order":null,"receipt":null,"schema":1,"username":"diah"}
